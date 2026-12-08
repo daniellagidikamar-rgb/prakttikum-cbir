@@ -40,12 +40,12 @@ def cosine_similarity(a, b):
 
 # Mengambil fitur dari dua gambar
 fitur1 = ekstrak_fitur("gambar1.jpg")
-fitur2 = ekstrak_fitur("sample.jpg")
+fitur2 = ekstrak_fitur("gambar3.jpg")
 
 # Membandingkan kedua gambar
 skor = cosine_similarity(fitur1, fitur2)
 
-print(f"Skor kemiripan gambar1 vs sample: {skor:.4f} ({skor * 100:.2f}%)")
+print(f"Skor kemiripan gambar1 vs gambar3: {skor:.4f} ({skor * 100:.2f}%)")
 
 # Membandingkan gambar dengan dirinya sendiri
 skor_sama = cosine_similarity(fitur1, fitur1)
